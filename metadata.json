@@ -1,0 +1,8 @@
+{
+  "name": "IPO Ledger — Workbook & Excel Generator",
+  "description": "Manage IPO Details and Investor Records with automated partnership calculations, status rules, and live-formula Excel (.xlsx) workbook generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
